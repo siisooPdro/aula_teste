@@ -64,3 +64,28 @@
     background-color: cornflowerblue;
     transition: 0.5s;
 }
+
+/* ---------------------------------------------------------------------------------------------- */
+/* NAV */
+
+.conteiner_nav {
+  background-color:#0b0b0b;
+  color: #fcfafa;
+  padding: 10px 30px;
+}
+.conteiner_nav_ul {
+  display: flex;
+}
+.conteiner_nav_ul li {
+  padding: 10px 10px;
+  list-style: none;
+  font-weight: bold;
+}
+.conteiner_nav_a {
+  color: #fcfafa;
+  text-decoration: none;
+}
+.conteiner_nav_a:hover {
+  color: cornflowerblue;
+  transition: 0.5s;
+}
