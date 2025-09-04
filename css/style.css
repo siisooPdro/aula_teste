@@ -4,7 +4,7 @@
   font-family: sans-serif;
 }
 
-.conteiner_header {
+.container_header {
   height: 90vh;
   background-image: url("../img/predio.jpg");
   background-repeat: no-repeat;
@@ -12,7 +12,7 @@
   background-position: center;
 }
 
-.conteiner_header_div {
+.container_header_div {
   height: 90vh;
   background: #000;
   background: radial-gradient(
@@ -27,65 +27,71 @@
   justify-content: center;
 }
 
-.conteiner_header_div_texto {
+.container_header_div_texto {
   width: 50%;
   text-align: center;
 }
 
-.conteiner_header_div_texto h1 {
+.container_header_div_texto h1 {
   font-size: 45px;
   font-weight: bold;
   padding-bottom: 3px;
   text-shadow: 1px 1px 5px black;
 }
 
-.conteiner_header_div_texto p {
+.container_header_div_texto p {
   font-size: 18px;
   font-weight: 100;
   line-height: 1.5;
   padding: 30px;
 }
 
-.conteiner_header_div_texto a {
-    color: white;
-    background-color: black;
-    padding-top: 5px;
-    padding-bottom: 5px;
-    padding-right: 25px;
-    padding-left: 25px;
-    border-radius: 25px;
-    padding: 12px;
-    margin-right: 15px;
-    margin-left: 15px;
-    text-decoration: none;
+.container_header_div_texto a {
+  color: white;
+  background-color: black;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-right: 25px;
+  padding-left: 25px;
+  border-radius: 25px;
+  padding: 12px;
+  margin-right: 15px;
+  margin-left: 15px;
+  text-decoration: none;
 }
 
-.conteiner_header_div_texto a:hover {
-    background-color: cornflowerblue;
-    transition: 0.5s;
+.container_header_div_texto a:hover {
+  background-color: cornflowerblue;
+  transition: 0.5s;
 }
 
 /* ---------------------------------------------------------------------------------------------- */
 /* NAV */
-
-.conteiner_nav {
-  background-color:#0b0b0b;
+.container_nav {
+  background-color: #0b0b0b;
   color: #fcfafa;
-  padding: 10px 30px;
+  padding: 15px 10px;
 }
-.conteiner_nav_ul {
+.container_nav_ul {
   display: flex;
 }
-.conteiner_nav_ul li {
+.container_nav_ul li {
   padding: 10px 10px;
   list-style: none;
   font-weight: bold;
 }
-.conteiner_nav_a {
+.container_nav_a {
   color: #fcfafa;
   text-decoration: none;
 }
-.conteiner_nav_a:hover {
+.container_nav_a:hover {
   color: cornflowerblue;
   transition: 0.5s;
+}
+/* ---------------------------------------------------------------------------------------------- */
+/* MAIN */
+.container {
+  border: 1px red solid;
+  width: 80%;
+  margin: 30px auto;
 }
