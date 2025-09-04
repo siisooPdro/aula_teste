@@ -1,0 +1,66 @@
+* {
+  margin: auto 0;
+  padding: auto 0;
+  font-family: sans-serif;
+}
+
+.conteiner_header {
+  height: 90vh;
+  background-image: url("../img/predio.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.conteiner_header_div {
+  height: 90vh;
+  background: #000;
+  background: radial-gradient(
+    circle,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(255, 255, 255, 0) 20%,
+    rgba(0, 0, 0, 0.75) 100%
+  );
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.conteiner_header_div_texto {
+  width: 50%;
+  text-align: center;
+}
+
+.conteiner_header_div_texto h1 {
+  font-size: 45px;
+  font-weight: bold;
+  padding-bottom: 3px;
+  text-shadow: 1px 1px 5px black;
+}
+
+.conteiner_header_div_texto p {
+  font-size: 18px;
+  font-weight: 100;
+  line-height: 1.5;
+  padding: 30px;
+}
+
+.conteiner_header_div_texto a {
+    color: white;
+    background-color: black;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 25px;
+    padding-left: 25px;
+    border-radius: 25px;
+    padding: 12px;
+    margin-right: 15px;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.conteiner_header_div_texto a:hover {
+    background-color: cornflowerblue;
+    transition: 0.5s;
+}
